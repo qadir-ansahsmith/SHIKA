@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Shika",
+    "slug": "shika",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./SHIKA_together_we_grow_logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./SHIKA_together_we_grow_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shika.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./SHIKA_together_we_grow_logo.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.shika.app"
+    },
+    "web": {
+      "favicon": "./SHIKA_together_we_grow_logo.png"
+    }
+  }
+}
+

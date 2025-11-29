@@ -1,0 +1,12 @@
+{
+  "color": {
+    "primary": {
+      "orange": "#FF7A1A"
+    }
+  },
+  "typography": {
+    "displayXL": {
+      "size": 32
+    }
+  }
+}
